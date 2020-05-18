@@ -18,6 +18,6 @@ it seems the diff lays down in github.
 
 Why?
 
-The jekyll offerd syntax for image is: "![](<realtive path to root>)"
+The jekyll offerd syntax for image is: "![](realtive path to root)"
 
 the github working syntax used the PATH-value taken from PATH-Button (right hand side on github repo)
