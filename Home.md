@@ -4,6 +4,8 @@ Welcome to the github-pages-with-jekyll wiki!
 
 
 ---
+00:40 19.05.2020
+---
 displaying images in jekyll on github page:
 
 may be a issue for jekyll + github:
