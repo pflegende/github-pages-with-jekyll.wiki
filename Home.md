@@ -1,6 +1,17 @@
 Welcome to the github-pages-with-jekyll wiki!
 
-# some notes for log aka journal 
+
+# some notes for log aka journal - here: exploreNetlify
+
+
+---
+2 Dezember 2020 19:09
+---
+[netlify](https://app.netlify.com/start/repos/pflegende%2Fgithub-pages-with-jekyll-template)
+
+_It looks like this is a Jekyll site, but **you don't have a Gemfile**. This will most likely lead to a broken build. Check out [migrating-your-jekyll-site-to-netlify](https://www.netlify.com/blog/2017/05/11/migrating-your-jekyll-site-to-netlify/) to fix this issue before deploying your site._
+
+# some notes for log aka journal - here: imagesInJekyll 
 
 
 ---
